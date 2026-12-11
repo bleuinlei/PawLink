@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     USERS ||--o{ PETS : "lists / owns"
     USERS ||--o{ FAVORITES : "saves"
