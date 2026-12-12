@@ -31,7 +31,7 @@ Because PawLink uses native modules (such as native Google Sign-In), **standard 
 
 > **For Maintainers (Hosting the Large `.apk`):** Because `.apk` files exceed standard Git file limits, upload the development `.apk` to **GitHub Releases** (recommended) or **Google Drive / EAS Build Dashboard** and paste the download link below so contributors can grab it easily.
 
-* **Download Development APK:** `[Insert GitHub Release or Google Drive APK Link Here]` *(or download from your EAS Build dashboard)*
+* **Download Development APK:** `(https://drive.google.com/file/d/1sdM63gVapefpDPru1Uvwfga98PaykZK6/view?usp=sharing)` *(or download from your EAS Build dashboard)*
 
 ### How to Install & Run with the Prebuilt APK
 
